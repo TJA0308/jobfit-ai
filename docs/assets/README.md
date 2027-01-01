@@ -30,3 +30,4 @@ These SVGs contain no scripts, embedded web content, external fonts, or tracking
 ## Browser capture status
 
 No screenshots or browser recording of the latest interface have been captured. The computer-use app approval timed out during this documentation update. The CLI preview does not establish responsive layout, browser-host rendering, or download behavior. When browser capture is available, use the [demo script](../DEMO.md) to record the real interface, include only fictional samples, and document the captured revision.
+- `app-evidence.jpg`: browser screenshot of the deployed app's demo ranking, with fictional resumes (captured 2027-01-01).

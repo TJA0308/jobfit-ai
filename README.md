@@ -25,9 +25,9 @@ The app separates **wording alignment** from **requirement evidence**. Its score
 
 ## Demo
 
-[![CLI walkthrough showing sample rankings, an exact resume excerpt, and a requirement without evidence](docs/assets/demo-preview.gif)](https://jobfit-ai-u9cgsvbwqbduxbhfpbsbls.streamlit.app/)
+[![The live app matching a job requirement to an exact sentence in a fictional resume](docs/assets/app-evidence.jpg)](https://jobfit-ai-u9cgsvbwqbduxbhfpbsbls.streamlit.app/)
 
-*Analysis output rendered as a CLI animation, using fictional samples. This is not a browser recording. [Static preview](docs/assets/demo-preview.png) · [Transcript](docs/assets/demo-output.txt)*
+*The live app's demo ranking, using fictional resumes. A [command-line walkthrough](docs/assets/demo-preview.gif) is also available ([transcript](docs/assets/demo-output.txt)).*
 
 In the [live app](https://jobfit-ai-u9cgsvbwqbduxbhfpbsbls.streamlit.app/):
 
@@ -36,7 +36,7 @@ In the [live app](https://jobfit-ai-u9cgsvbwqbduxbhfpbsbls.streamlit.app/):
 3. Select a requirement to inspect the excerpt and its **Source details**.
 4. Try **Tailoring** and **Score details**, then download a report.
 
-Browser screenshots, responsive layout checks, and the deployed upload/download smoke check remain pending. See [release verification](docs/RELEASE_CHECK.md).
+Responsive layout checks and the deployed upload/download smoke check remain pending. See [release verification](docs/RELEASE_CHECK.md).
 
 ## Quick start
 
